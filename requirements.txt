@@ -5,6 +5,6 @@ scikit-learn
 lightgbm
 joblib
 requests
+plotly
 openpyxl
-pyarrow
 PyGithub
